@@ -1,0 +1,8 @@
+README.md
+app.py
+pyproject.toml
+pa4_dashboard.egg-info/PKG-INFO
+pa4_dashboard.egg-info/SOURCES.txt
+pa4_dashboard.egg-info/dependency_links.txt
+pa4_dashboard.egg-info/requires.txt
+pa4_dashboard.egg-info/top_level.txt
